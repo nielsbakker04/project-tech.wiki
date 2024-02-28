@@ -24,7 +24,8 @@ Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor 
 
         <input type="submit" value="Account aanmaken">
        </form>
-    
+  
+![](https://ibb.co/WK34bXh) 
 
 
 #### Proces
