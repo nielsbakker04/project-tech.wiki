@@ -8,8 +8,6 @@ Deze week stond in het thema van formulieren. Tijdens les 3.1 leerde we de basis
 
 Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor het aanmaken van een account.
 
-<body>
-    <section class="formulier">
        <form action="/account-aanmaken" method="POST">
         <h2>Registreren</h2>
         <p>Vul je gegevens in</p>
