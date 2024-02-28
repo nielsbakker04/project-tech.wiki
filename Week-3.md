@@ -8,8 +8,6 @@ Deze week stond in het thema van formulieren. Tijdens les 3.1 leerde we de basis
 
 Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor het aanmaken van een account.
 
-
-`
 <body>
     <section class="formulier">
        <form action="/account-aanmaken" method="POST">
@@ -30,7 +28,9 @@ Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor 
         <input type="submit" value="Account aanmaken">
        </form>
     </section>
-    `
+    
+
+
 #### Proces
 > Welke keuzes heb je gemaakt en waarom?
 
