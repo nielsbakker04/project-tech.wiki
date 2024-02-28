@@ -11,7 +11,6 @@ Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor 
 <body>
     <section class="formulier">
        <form action="/account-aanmaken" method="POST">
-       
         <h2>Registreren</h2>
         <p>Vul je gegevens in</p>
 
