@@ -8,6 +8,7 @@ Deze week stond in het thema van formulieren. Tijdens les 3.1 leerde we de basis
 
 Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor het aanmaken van een account.
 
+
 `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,88 +38,7 @@ Als huiswerkopdracht voor de volgende les moesten we een formulier coderen voor 
         <input type="submit" value="Account aanmaken">
        </form>
     </section>
-    
-<style>body{
-    opacity: 0.8;
-    opacity: 0.8;
-    background-image: radial-gradient(#444cf7 0.5px, #e5e5f7 0.5px);
-    display: grid;
-    align-content: center;
-    justify-content: center;
-    height: 100vh;
-    width: 100vw;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-}
-
-.formulier{
-    background-color: white;
-    display: grid;
-    width: 25em;
-    height: 30em;
-    border-radius: 1em;
-    justify-items: center;
-    align-items: center;
-    box-shadow: rgb(191, 186, 186) 1px 1px 15px;
-}
-
-.formulier>form{
-    align-items: center;
-    display: grid;
-    width: 60%;
-}
-
-form h2{
-    font-size: 2em;
-    margin-bottom: -0.3em;
-}
-
-form p {
-    margin-bottom: 2em;
-    font-size: 0.9em;
-}
-
-.formulier>form>input{
-border-radius: 0.2em;
-border: grey 1px solid;
-margin-bottom: 1.5em;
-min-height: 2em;
-}
-
-form label{
-    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    font-size: 0.8em;
-    margin-bottom: 0.5em;
-    font-weight: 700;
-}
-
-form input[type=submit]{
-    padding: 0.5em 0.9em 0.5em 0.9em;
-    width: 13em;
-    height: 2.5em;
-    border: none;
-    font-weight: 700;
-    color: white;
-    background-color: #444cf7;
-}
-
-form label:nth-of-type(3){
-    font-size: 0.6em;
-    font-weight: 500;
-    margin-top: -0.5em;
-    margin-bottom: 0.8em;
-}
-
-input:required:valid{
-    outline: green solid 1px;
-}
-
-input:required:invalid{
-    outline: red solid 1px
-}
-</style>
-</body>
-</html>`
-
+    `
 #### Proces
 > Welke keuzes heb je gemaakt en waarom?
 
