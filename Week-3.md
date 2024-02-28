@@ -12,6 +12,8 @@
 ## Feedbackvragen
 > Vragen aan je teamleden en/of docent over jouw werk en/of functioneren
 
+***
+
 ## Hulpvragen
 > Welke aspecten van je taken/verantwoordelijkheden heb je hulp bij nodig?
 
