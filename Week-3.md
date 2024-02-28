@@ -1,10 +1,10 @@
 
 ## Verslag
 
-### Product
+#### Product
 > Wat heb je onderzocht? Waarmee heb je geëxperimenteerd?
 
-### Proces
+#### Proces
 > Welke keuzes heb je gemaakt en waarom?
 
 ***
