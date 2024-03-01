@@ -59,3 +59,6 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 
 * Het toevoegen van de gebruikersgegevens aan een database (front-enders)
 * Inlog pagina die kijkt over naam overeenkomt met het wachtwoord in de database
+
+
+## Opbrengst van de feedback
