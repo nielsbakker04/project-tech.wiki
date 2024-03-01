@@ -1,4 +1,4 @@
-# Week 3
+
 ## Verslag
 
 #### Product
@@ -23,15 +23,22 @@ Deze week stond in het thema van formulieren. Tijdens les 3.1 leerde we de basis
         <input type="submit" value="Account aanmaken">
        </form>
 
-
-<img width="1512" alt="Screenshot 2024-02-28 at 15 14 45" src="https://github.com/nielsbakker04/project-tech/assets/144062046/946d7a7a-595b-45ba-ba01-cafe184213f4">
+<img width="1512" alt="Screenshot 2024-03-01 at 10 04 29" src="https://github.com/nielsbakker04/project-tech/assets/144062046/898d659e-97a8-41a5-a60e-cadc5d03ae64">
 
 Wat heb ik geleerd?
 * Label toevoegen voor goede semantische code
 * Geëxperimenteerd met verschillende input types
 * Verdiept in patterns & regular expressions
 
+Vervolgens heb ik het formulier uitgebreid met een bevestiging van het registreren. In deze bevestiging waren de ingevulde gegevens verwerkt door middel van de volgende code:
 
+`//	res.send(Bedankt voor het registreren onder de naam: ${req.body.naam}, wachtwoord: ${req.body.wachtwoord} en geboortedatum: ${req.body.geboortedatum})`
+
+Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annotatie heb ik dynamische code toegevoegd waardoor de ingevulde gegevens in de html worden verwerkt. Hieronder zie je de code en resultaat.
+
+<img width="1148" alt="Screenshot 2024-03-01 at 10 03 26" src="https://github.com/nielsbakker04/project-tech/assets/144062046/22537b78-1780-48e0-b75f-7ae3fd2064d3">
+
+<img width="1512" alt="Screenshot 2024-03-01 at 10 04 52" src="https://github.com/nielsbakker04/project-tech/assets/144062046/26162bb5-6165-4ff6-be79-30845576b0d6">
 
 
 #### Proces
@@ -42,8 +49,12 @@ Wat heb ik geleerd?
 ## Feedbackvragen
 > Vragen aan je teamleden en/of docent over jouw werk en/of functioneren
 
+* Ik heb nu de css telkens in de html geschreven. Waar moet dit officieel staan? Is dit static CSS?
+
+
 ***
 
 ## Hulpvragen
 > Welke aspecten van je taken/verantwoordelijkheden heb je hulp bij nodig?
 
+* Het toevoegen van de gebruikersgegevens aan een Database (front-enders)
