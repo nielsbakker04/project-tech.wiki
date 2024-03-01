@@ -57,4 +57,5 @@ Later heb ik hiervoor een aparte ejs view-pagina voor aangemaakt. Met <%=> annot
 ## Hulpvragen
 > Welke aspecten van je taken/verantwoordelijkheden heb je hulp bij nodig?
 
-* Het toevoegen van de gebruikersgegevens aan een Database (front-enders)
+* Het toevoegen van de gebruikersgegevens aan een database (front-enders)
+* Inlog pagina die kijkt over naam overeenkomt met het wachtwoord in de database
